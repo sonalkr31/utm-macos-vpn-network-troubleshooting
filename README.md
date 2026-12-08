@@ -1372,4 +1372,7 @@ If this guide helped you resolve your virtual machine networking problem, consid
 
 ## 30. License
 
-This documentation is intended to be distributed under the MIT License. See the LICENSE file once it has been added to the repository.
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
