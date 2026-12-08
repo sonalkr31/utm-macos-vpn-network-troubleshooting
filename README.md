@@ -586,8 +586,8 @@ The configuration that ultimately worked was UTM's Emulated VLAN networking mode
     
 <img width="1824" height="1528" alt="utm-emulated-vlan" src="https://github.com/user-attachments/assets/6b9f6442-a299-479f-8d53-b40eb543a32f" />
 
+<img width="1126" height="621" alt="image" src="https://github.com/user-attachments/assets/afe09b6a-e7ea-43b9-affb-4296d2001f61" />
 
-![UTM Emulated VLAN Configuration](screenshots/utm-emulated-vlan.png)
 
 *Figure 1. Working UTM Emulated VLAN configuration using virtio-net-pci.*
 
@@ -620,7 +620,8 @@ The following VPN preferences were observed in the working environment:
 
     ### VPN Configuration Screenshot
 
-![Red Shield VPN Settings](screenshots/vpn-network-settings.png)
+<img width="316" height="543" alt="image" src="https://github.com/user-attachments/assets/d3cf44dd-bd75-4e54-887d-24cb467ff1fc" />
+
 
 *Figure 2. Observed VPN network preferences in the working environment.*
 
@@ -933,8 +934,10 @@ A failed IPv6 test alone does not prove that IPv6 leaks are impossible under eve
 ## 19. Final Results
 
 ### Successful Network Recovery
+<img width="1398" height="253" alt="image" src="https://github.com/user-attachments/assets/32447768-0994-4426-9697-4cbb6e4bebbc" />
 
-![Successful IPv4 Recovery](screenshots/after-troubleshooting.png)
+<img width="662" height="645" alt="image" src="https://github.com/user-attachments/assets/a30b4dae-62d2-4490-95ea-4bb254045967" />
+
 
 *Figure 3. Successful routing, DNS and HTTPS connectivity validation.*
 
