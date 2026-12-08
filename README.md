@@ -583,6 +583,9 @@ The configuration that ultimately worked was UTM's Emulated VLAN networking mode
 
     
     ### UTM Network Configuration Screenshot
+    
+<img width="1824" height="1528" alt="utm-emulated-vlan" src="https://github.com/user-attachments/assets/6b9f6442-a299-479f-8d53-b40eb543a32f" />
+
 
 ![UTM Emulated VLAN Configuration](screenshots/utm-emulated-vlan.png)
 
