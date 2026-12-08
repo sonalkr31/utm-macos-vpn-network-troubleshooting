@@ -581,6 +581,13 @@ The configuration that ultimately worked was UTM's Emulated VLAN networking mode
 9. Save the configuration.
 10. Start the virtual machine.
 
+    
+    ### UTM Network Configuration Screenshot
+
+![UTM Emulated VLAN Configuration](screenshots/utm-emulated-vlan.png)
+
+*Figure 1. Working UTM Emulated VLAN configuration using virtio-net-pci.*
+
 Final configuration:
 
 | Setting | Value |
@@ -607,6 +614,12 @@ The following VPN preferences were observed in the working environment:
 | Kill Switch | Disabled |
 | VPN Only Access | Disabled |
 | Local Network Access | Enabled |
+
+    ### VPN Configuration Screenshot
+
+![Red Shield VPN Settings](screenshots/vpn-network-settings.png)
+
+*Figure 2. Observed VPN network preferences in the working environment.*
 
 Local Network Access allows communication with local network resources according to the VPN application's implementation.
 
@@ -915,6 +928,12 @@ IPv6 was not disabled as part of the documented troubleshooting session.
 A failed IPv6 test alone does not prove that IPv6 leaks are impossible under every network condition.
 
 ## 19. Final Results
+
+### Successful Network Recovery
+
+![Successful IPv4 Recovery](screenshots/after-troubleshooting.png)
+
+*Figure 3. Successful routing, DNS and HTTPS connectivity validation.*
 
 | Component | Before troubleshooting | Final result |
 |---|---|---|
